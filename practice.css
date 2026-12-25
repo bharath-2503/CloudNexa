@@ -1,0 +1,91 @@
+header>div{height:66px}
+#tracks{margin-top:20px}
+.course{height:104px;padding:12px 22px}
+.course strong{font-size:20px;margin:2px 0 0}
+.art{width:35%}
+.layout{margin-top:18px;grid-template-columns:minmax(0,1fr) 300px}
+article.panel{padding:36px}
+.top .tag,.hint,.actions button{border-radius:30px}
+.tag,.clock,.stats .panel{font-size:12px;letter-spacing:.8px;text-transform:uppercase;font-weight:700}
+.hint{margin-left:auto;color:var(--blue);background:var(--pale);padding:7px 14px;gap:6px}
+.hint svg{width:17px}
+h1{margin-top:30px;font-size:22px}
+.choices{margin:22px 0 35px;gap:14px}
+.choice{gap:13px;min-height:60px;border-radius:13px}
+.choice:has(:checked){color:var(--blue);box-shadow:inset 0 0 0 .5px var(--blue)}
+.choice:focus-within{outline:none}
+.choice:has(:focus-visible){outline:3px solid #edab39}
+.choice input,.choice .mark{margin:0}
+.choice .mark{min-width:20px}
+.prefix{font-size:14px;margin-right:4px}
+.actions{padding-top:5px;border:0}
+.actions button{padding:11px 21px}
+#check{color:var(--blue);border-color:var(--blue)}
+aside{display:grid;gap:13px}
+aside .panel{padding:16px 20px;border-radius:15px}
+.timer{text-align:center;display:grid;justify-items:center}
+.clock,h2{display:flex;align-items:center;gap:6px}
+.clock svg,h2 svg,.tools svg{width:16px;height:16px}
+.timer strong{font-size:32px;letter-spacing:-1px;line-height:1.35;font-variant-numeric:tabular-nums}
+.timer button,.sets{color:var(--blue);font-size:13px;padding:2px 6px}
+.palette h2{font-size:15px;font-weight:600}
+.sets{background:var(--pale);padding:5px 9px}
+.grid{gap:6px;margin:13px 0 1px}
+.grid button{background:var(--bg);border:1px solid transparent;height:39px;border-radius:8px}
+.grid button.filled{background:#099e76;color:white}
+.grid button:hover:enabled{border-color:var(--blue)}
+.grid button.current{background:var(--paper);color:var(--blue);border-color:var(--blue);box-shadow:0 0 0 2px var(--pale)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stats .panel{padding:10px 4px;text-align:center;color:var(--sub);border-radius:11px}
+.stats b{display:block;font-size:22px;line-height:1.2;color:var(--ink)}
+.submit{background:#e83842;color:white;border-radius:12px;padding:13px;font-size:16px}
+.submit:hover:enabled{background:#bf2430;color:white}
+.tools button{padding:4px;font-size:13px;color:var(--sub);gap:5px}
+.clue{margin-top:12px;background:var(--pale);padding:12px;color:var(--blue);border-radius:9px}
+@media(max-width:980px){.layout{grid-template-columns:minmax(0,1fr) 270px}article.panel,aside .panel{padding:16px}.actions button{padding:11px;font-size:14px}.course{padding:12px}.course strong{font-size:18px}}
+@media(max-width:790px){.layout{grid-template-columns:minmax(0,1fr)}.course{height:112px}.course strong{margin:6px 0}.choices{margin:16px 0 21px}h1{margin-top:20px;font-size:20px}.timer{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap}.timer strong{font-size:23px}.clock{font-size:11px}.grid button{height:43px}.layout{gap:14px}}
+@media(max-width:560px){#tracks{margin-top:14px}.course{padding:10px}.course strong{font-size:16px}.art{width:30%;bottom:0}.layout{margin-top:14px}.tag{font-size:11px;padding:7px 9px}.choice{min-height:50px}.actions{gap:6px}.actions button{padding:12px 8px;font-size:13px;flex:1;line-height:1.25;min-height:46px}.actions button:first-child{flex:.73}h1{font-size:18px}.top{gap:4px}.choices{gap:10px}.hint{padding:7px 10px}}
+@media(max-width:420px){.art{display:none}.course strong{max-width:none}.actions button{padding:9px 5px}.timer.panel{padding:10px}.clock{letter-spacing:0}.timer button{padding:4px}}
+.setup{max-width:580px;margin:12px auto}
+.setup h1{font-size:clamp(24px,3vw,32px);margin:17px 0 3px}
+.timerOption{background:var(--bg);display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:14px;padding:20px;margin:28px 0 12px;cursor:pointer}
+.timerOption:has(:checked){background:var(--pale);border-color:var(--blue)}
+.timerOption small{display:block;margin-top:3px}
+#timed{width:48px;height:28px;border:0;border-radius:20px;background:#8190a7;padding:4px;margin:0}
+#timed:before{content:"";display:block;width:20px;height:20px;border-radius:50%;background:white}
+#timed:checked{background:#245ff0}
+#timed:checked:before{transform:translateX(20px)}
+#timed:focus-visible{outline:3px solid orange;outline-offset:3px}
+#modeNote{font-size:15px;color:var(--sub);min-height:3em}
+.setup .primary{width:100%;margin-top:26px;font-size:16px;padding:14px}
+.setsList h2{margin:4px 8px 14px}
+.setsList button{width:100%;padding:12px;margin:4px 0;border:1px solid transparent}
+.setsList small{font-weight:400}
+.setsList button.active{border-color:var(--blue);background:var(--pale);color:var(--blue)}
+@media(max-width:560px){.timerOption{padding:14px}.setup{margin:4px 0}}
+.resultBox{display:grid;justify-items:center;padding:18px 8px;background:var(--pale);border-radius:16px;margin-top:16px}
+.resultBox strong{font-size:46px;line-height:1.25;color:var(--blue);letter-spacing:-2px}
+.resultBox p,.prior{margin:8px 0 0;color:var(--sub);font-size:14px}
+.breakdown{display:grid;grid-template-columns:1fr 1fr 1.2fr;text-align:center;margin:20px 0;font-size:13px;color:var(--sub)}
+.breakdown b{display:block;font-size:21px}
+.breakdown span+span{border-left:1px solid var(--line)}
+.resultActions{display:flex;gap:10px;flex-wrap:wrap}
+.resultActions button{flex:1;white-space:nowrap;padding:12px}
+.reviewTitle{margin:24px 0 0;font-size:16px}
+.timer #time{font-size:26px}
+.match{display:grid;gap:10px;border:1px solid var(--line);padding:16px;border-radius:14px;min-width:0}
+.match select{width:100%;min-width:0;font:inherit;padding:10px;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:8px}
+.match select:disabled{opacity:1}
+.feedback{overflow-wrap:anywhere}
+.top .tag{letter-spacing:.25px}
+@media(max-width:420px){.top .tag{font-size:10px}.hint{padding:6px}.match select{font-size:14px}}
+.dark .course{background:linear-gradient(115deg,#172945,#17345b);color:#edf5ff}
+.dark .course.ai{background:linear-gradient(115deg,#23213d,#36275c)}
+.dark .course small{color:#c3cfe4}
+.dark .course .tags{color:#94c8ff}
+.dark .course.ai .tags{color:#d2b6ff}
+.dark .course.ai.on{border-color:#ab89ff}
+.dark .course.on .tick{color:#fff;background:#285fd4}
+.dark .course.ai.on .tick{background:#7541d8}
+.dark .actions #check:disabled{color:#b6ccef;opacity:.7}
+.dark .course strong,.dark .course.ai strong{color:#f4f7ff}
